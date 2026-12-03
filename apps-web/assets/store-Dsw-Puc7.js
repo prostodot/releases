@@ -1,0 +1,1 @@
+import{n as e}from"./marketplace-page-BV1rR8wm.js";import{r as t}from"./index-QkBKgA-Q.js";import{Rt as n}from"./separator-2V5HkSIg.js";var r=n();function i(){let{source:n,app:i}=t.useSearch();return(0,r.jsx)(e,{source:n,id:i})}export{i as component};

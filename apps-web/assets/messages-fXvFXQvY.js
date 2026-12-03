@@ -1,0 +1,1 @@
+import{r as e}from"./messages-page-B32uA8ZQ.js";var t=e;export{t as component};

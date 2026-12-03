@@ -1,0 +1,1 @@
+import{_n as e,s as t}from"./index-QkBKgA-Q.js";var n=new e(r(),`prosto-vps-panels-v1`,e=>{try{let t=JSON.parse(e??`[]`);return Array.isArray(t)?[...new Set(t.filter(i))]:[]}catch{return[]}});function r(){try{return globalThis.localStorage}catch{return}}function i(e){return typeof e==`string`&&t(e)?.origin===e}export{n as t};
