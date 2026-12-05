@@ -1,1 +1,0 @@
-import{L as e}from"./index-QkBKgA-Q.js";async function t(t){if(t.size>1048576)throw Error(`Файл превышает 1 МБ`);let n,r=await e.import(JSON.parse(await t.text()),e=>{n=e});return{id:n,warnings:r}}export{t};
