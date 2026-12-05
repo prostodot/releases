@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/releases/space-web/sw.js', { scope: '/releases/space-web/' })})}

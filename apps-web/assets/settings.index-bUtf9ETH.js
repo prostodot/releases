@@ -1,1 +1,0 @@
-import{M as e,Y as t}from"./index-DPSaIOEq.js";import{n}from"./page-slots-Ys9c-kfn.js";import{t as r}from"./jsx-runtime-DApVmHJR.js";var i=r();function a(){return(0,i.jsxs)(e,{children:[(0,i.jsx)(n,{title:`Настройки`}),(0,i.jsx)(t,{})]})}export{a as component};
