@@ -1,0 +1,1 @@
+function e(e){return[...Object.entries(e.collections??{}).map(([e,t])=>({id:e,node:{...t,type:`collection`}})),...Object.entries(e.records??{}).map(([e,t])=>({id:e,node:{...t,type:`record`}}))]}export{e as t};
